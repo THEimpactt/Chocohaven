@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-18",
+  "scope": "Static project, source, asset, inventory, and GLB structural validation; not owner visual approval or live ordering verification",
+  "passed": 25,
+  "failed": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "81 items in 11 categories with expected counts",
+      "pass": true,
+      "details": "{'cakes': 25, 'cup-cakes': 8, 'sundae': 7, 'muffins': 4, 'donuts-mini': 8, 'desserts': 8, 'cookies': 5, 'biscuits': 3, 'mini-cheese-cakes': 3, 'brownies': 5, 'dry-cakes': 5}"
+    },
+    {
+      "name": "Item IDs and asset paths are unique",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Source wording and anomalous cake serials preserved",
+      "pass": true,
+      "details": "['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '26', '24', '25']"
+    },
+    {
+      "name": "Every published variant has a positive integer price",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Source-verified ordering number normalized correctly",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "No unsupported business-fact fields added",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Source audit has 125 rows",
+      "pass": true,
+      "details": "125"
+    },
+    {
+      "name": "Every JSON variant agrees with its selected audit price",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Lotus conflicting observations preserved without silent repricing",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Higher-price fallback label not fabricated for non-like-for-like tags",
+      "pass": true,
+      "details": "0 fallback rows; display tags omit size/weight"
+    },
+    {
+      "name": "All supplied originals preserved byte-for-byte",
+      "pass": true,
+      "details": "5 files"
+    },
+    {
+      "name": "Every menu image, poster, model, and source path resolves",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Complete working asset file counts",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "All final renders are 1024×1024",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Asset provenance inventory has 179 rows and resolving local outputs",
+      "pass": true,
+      "details": "179"
+    },
+    {
+      "name": "Image plan has actual method/review status for all 81 items",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Manifest, render inventory, model inventory, and review cover the same 81 IDs",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "All visual reviews remain explicitly pending with itemized blockers",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Seven final contact sheets exist",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "All 81 GLBs are valid non-empty triangular PBR meshes and match inventories",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Every item has a distinct GLB binary",
+      "pass": true,
+      "details": "81 unique hashes"
+    },
+    {
+      "name": "Model CSV triangle/byte counts match final GLBs",
+      "pass": true,
+      "details": "[]"
+    },
+    {
+      "name": "Final model totals match manifest",
+      "pass": true,
+      "details": "1,244,756 triangles"
+    },
+    {
+      "name": "Unconfigured previews cannot emit localhost canonical/social URLs",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Structured data omits unsupported address, hours, reviews, and currency offers",
+      "pass": true,
+      "details": ""
+    }
+  ]
+}

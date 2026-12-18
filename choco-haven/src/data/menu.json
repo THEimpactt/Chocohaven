@@ -1,0 +1,2468 @@
+{
+  "business": {
+    "name": "Choco Haven Bake Shop",
+    "shortName": "Choco Haven",
+    "phoneDisplay": "+92 309 125 1133",
+    "phoneHref": "+923091251133",
+    "whatsapp": "923091251133",
+    "currency": "Rs",
+    "currencyNote": "Rs confirmed in project conversation on 2026-12-18; display tags show Rs. and menu pages show bare numerals.",
+    "imageNotice": "Some menu images are AI-generated and others are procedural 3D renders. All visuals are representative, not guaranteed depictions of the actual product. Confirm design, ingredients, availability and price on WhatsApp.",
+    "assetCoverage": {
+      "menuItems": 81,
+      "aiPhotosInWorkingCatalogue": 8,
+      "proceduralRendersInWorkingCatalogue": 73,
+      "renderPosters": 81,
+      "glbModels": 81,
+      "aiPhotographyPending": 73
+    }
+  },
+  "categories": [
+    {
+      "id": "cakes",
+      "name": "Cakes",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg"
+    },
+    {
+      "id": "cup-cakes",
+      "name": "Cup Cakes",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "sundae",
+      "name": "Sundae",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "muffins",
+      "name": "Muffins",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "donuts-mini",
+      "name": "Donuts Mini",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "cookies",
+      "name": "Cookies",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "biscuits",
+      "name": "Biscuits",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "mini-cheese-cakes",
+      "name": "Mini Cheese Cakes",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg"
+    },
+    {
+      "id": "brownies",
+      "name": "Brownies",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg"
+    },
+    {
+      "id": "dry-cakes",
+      "name": "Dry Cakes",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg"
+    }
+  ],
+  "items": [
+    {
+      "id": "cake-chocolate-heaven",
+      "category": "cakes",
+      "name": "Chocolate Heaven",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 750
+        },
+        {
+          "label": "2 Pound",
+          "amount": 1500
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-chocolate-heaven.webp",
+      "model": "/models/cake-chocolate-heaven.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#b98578",
+        "accentColor": "#4a2518",
+        "topping": "vertical chocolate wafers",
+        "prompt": "A round cake with muted pink-brown frosting and vertical dark chocolate wafer strips around the sides, simple top, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-chocolate-heaven.webp",
+      "posterSource": "/assets/renders/cake-chocolate-heaven.jpg",
+      "imageSource": "/assets/generated/menu/cake-chocolate-heaven.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-dry-fruit-cake",
+      "category": "cakes",
+      "name": "Dry Fruit Cake",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 800
+        },
+        {
+          "label": "2 Pound",
+          "amount": 1600
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-dry-fruit-cake.webp",
+      "model": "/models/cake-dry-fruit-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#8a5a35",
+        "accentColor": "#d8b47a",
+        "topping": "chopped dry fruit",
+        "prompt": "A simple round golden-brown dry fruit cake with a sparse chopped dry-fruit topping, no icing letters, no extra decorations",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-dry-fruit-cake.webp",
+      "posterSource": "/assets/renders/cake-dry-fruit-cake.jpg",
+      "imageSource": "/assets/renders/cake-dry-fruit-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-chocolate-mousse-cake",
+      "category": "cakes",
+      "name": "Chocolate Mousse Cake",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 800
+        },
+        {
+          "label": "2 Pound",
+          "amount": 1600
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-chocolate-mousse-cake.webp",
+      "model": "/models/cake-chocolate-mousse-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#3b2523",
+        "accentColor": "#6b4640",
+        "topping": "smooth ganache",
+        "prompt": "A round dark chocolate mousse cake with smooth matte ganache and a clean minimal top, no shards, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-chocolate-mousse-cake.webp",
+      "posterSource": "/assets/renders/cake-chocolate-mousse-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-chocolate-mousse-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-coffee-cake",
+      "category": "cakes",
+      "name": "Coffee cake",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 1600
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-coffee-cake.webp",
+      "model": "/models/cake-coffee-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#eee4d2",
+        "accentColor": "#b89a7a",
+        "topping": "fine piped lines",
+        "prompt": "A round coffee cake with ivory frosting and very fine horizontal piped lines around the sides, minimal top, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-coffee-cake.webp",
+      "posterSource": "/assets/renders/cake-coffee-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-coffee-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-oreo-cake",
+      "category": "cakes",
+      "name": "Oreo cake",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 800
+        },
+        {
+          "label": "2 Pound",
+          "amount": 1700
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-oreo-cake.webp",
+      "model": "/models/cake-oreo-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#f1eadc",
+        "accentColor": "#2d2524",
+        "topping": "chocolate drip and cookie pieces",
+        "prompt": "A round white frosted Oreo cake with a restrained dark chocolate drip and a few sandwich cookie pieces on top, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-oreo-cake.webp",
+      "posterSource": "/assets/renders/cake-oreo-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-oreo-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-red-velvet-cake",
+      "category": "cakes",
+      "name": "Red Velvet cake",
+      "sourceSerial": "6",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 900
+        },
+        {
+          "label": "2 Pound",
+          "amount": 1900
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-red-velvet-cake.webp",
+      "model": "/models/cake-red-velvet-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#f0e7da",
+        "accentColor": "#9e3434",
+        "topping": "red top border",
+        "prompt": "A round red velvet cake with smooth ivory frosting and a thin deep-red border around the top edge, no other decorations",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-red-velvet-cake.webp",
+      "posterSource": "/assets/renders/cake-red-velvet-cake.jpg",
+      "imageSource": "/assets/renders/cake-red-velvet-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-dairy-milk-cake",
+      "category": "cakes",
+      "name": "Dairy milk cake",
+      "sourceSerial": "7",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 900
+        },
+        {
+          "label": "2 Pound",
+          "amount": 2000
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-dairy-milk-cake.webp",
+      "model": "/models/cake-dairy-milk-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#9a6a5b",
+        "accentColor": "#4b2d26",
+        "topping": "chocolate buttons",
+        "prompt": "A round milk chocolate cake with smooth brown frosting and a few small chocolate buttons on top, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-dairy-milk-cake.webp",
+      "posterSource": "/assets/renders/cake-dairy-milk-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-dairy-milk-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-double-fudge-cake",
+      "category": "cakes",
+      "name": "Double fudge cake",
+      "sourceSerial": "8",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 1900
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-double-fudge-cake.webp",
+      "model": "/models/cake-double-fudge-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#2f2222",
+        "accentColor": "#e5d5bd",
+        "topping": "chocolate curls",
+        "prompt": "A round double fudge cake with dark ganache and a few pale chocolate curls on top, restrained decoration, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-double-fudge-cake.webp",
+      "posterSource": "/assets/renders/cake-double-fudge-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-double-fudge-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-kitkat-cake",
+      "category": "cakes",
+      "name": "Kitkat Cake",
+      "sourceSerial": "9",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2000
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-kitkat-cake.webp",
+      "model": "/models/cake-kitkat-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#4a2d25",
+        "accentColor": "#b68a55",
+        "topping": "wafer fingers",
+        "prompt": "A round Kitkat cake with smooth dark chocolate frosting and a few chocolate wafer fingers on top, simple presentation, no logo lettering",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-kitkat-cake.webp",
+      "posterSource": "/assets/renders/cake-kitkat-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-kitkat-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-lotus-cake",
+      "category": "cakes",
+      "name": "Lotus Cake",
+      "sourceSerial": "10",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 1000
+        },
+        {
+          "label": "2 Pound",
+          "amount": 2200
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-lotus-cake.webp",
+      "model": "/models/cake-lotus-cake.glb",
+      "imageStatus": "AI-generated representative image — visually reviewed; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#c58b4d",
+        "accentColor": "#f2e5ce",
+        "topping": "caramel drip and biscuit",
+        "prompt": "A round Lotus cake with caramel-colored sides, a creamy top, subtle caramel drip, one caramelized biscuit and a small amount of biscuit crumb, no other decorations",
+        "reference": "menu plus composite and display-case photographs"
+      },
+      "poster": "/assets/optimized/posters/cake-lotus-cake.webp",
+      "posterSource": "/assets/renders/cake-lotus-cake.jpg",
+      "imageSource": "/assets/generated/menu/cake-lotus-cake.jpg",
+      "visualReview": "AI text-to-image; reviewed and accepted for working catalogue"
+    },
+    {
+      "id": "cake-malteser-cake",
+      "category": "cakes",
+      "name": "Malteser Cake",
+      "sourceSerial": "11",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2100
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-malteser-cake.webp",
+      "model": "/models/cake-malteser-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#a87955",
+        "accentColor": "#e0c39d",
+        "topping": "malted milk balls",
+        "prompt": "A round Malteser cake with light chocolate frosting and a few malted milk balls on top, minimal decoration, no brand lettering",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-malteser-cake.webp",
+      "posterSource": "/assets/renders/cake-malteser-cake.jpg",
+      "imageSource": "/assets/renders/cake-malteser-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-toffee-cake",
+      "category": "cakes",
+      "name": "Toffee Cake",
+      "sourceSerial": "12",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2100
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-toffee-cake.webp",
+      "model": "/models/cake-toffee-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#5a362b",
+        "accentColor": "#f0dfc8",
+        "topping": "toffee and cream",
+        "prompt": "A round toffee cake with dark caramel frosting and a small neat cream topping, simple elegant finish, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-toffee-cake.webp",
+      "posterSource": "/assets/renders/cake-toffee-cake.jpg",
+      "imageSource": "/assets/renders/cake-toffee-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-bounty-cake",
+      "category": "cakes",
+      "name": "Bounty cake",
+      "sourceSerial": "13",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2300
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-bounty-cake.webp",
+      "model": "/models/cake-bounty-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#e8e0d2",
+        "accentColor": "#4a3028",
+        "topping": "coconut and chocolate",
+        "prompt": "A round Bounty cake with white frosting, a little shredded coconut and dark chocolate on top, restrained decoration, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-bounty-cake.webp",
+      "posterSource": "/assets/renders/cake-bounty-cake.jpg",
+      "imageSource": "/assets/renders/cake-bounty-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-nutella-cake",
+      "category": "cakes",
+      "name": "Nutella cake",
+      "sourceSerial": "14",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2300
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-nutella-cake.webp",
+      "model": "/models/cake-nutella-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#5a3429",
+        "accentColor": "#8a5a3c",
+        "topping": "hazelnut swirl",
+        "prompt": "A round Nutella cake with smooth chocolate-hazelnut frosting and a subtle swirled top, no extra decorations, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-nutella-cake.webp",
+      "posterSource": "/assets/renders/cake-nutella-cake.jpg",
+      "imageSource": "/assets/renders/cake-nutella-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-salted-caramel",
+      "category": "cakes",
+      "name": "Salted Caramel",
+      "sourceSerial": "15",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2300
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-salted-caramel.webp",
+      "model": "/models/cake-salted-caramel.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#eee2cd",
+        "accentColor": "#b8733f",
+        "topping": "caramel glaze",
+        "prompt": "A round salted caramel cake with ivory frosting and a smooth caramel glazed top, minimal decoration, no salt crystals, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-salted-caramel.webp",
+      "posterSource": "/assets/renders/cake-salted-caramel.jpg",
+      "imageSource": "/assets/renders/cake-salted-caramel.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-three-milk-cake",
+      "category": "cakes",
+      "name": "Three milk cake",
+      "sourceSerial": "16",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 1100
+        },
+        {
+          "label": "2 Pound",
+          "amount": 2300
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-three-milk-cake.webp",
+      "model": "/models/cake-three-milk-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#e7d7bd",
+        "accentColor": "#f5eddf",
+        "topping": "plain cream",
+        "prompt": "A simple round three milk cake with pale cream frosting and a clean untreated top, no fruit, no nuts, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-three-milk-cake.webp",
+      "posterSource": "/assets/renders/cake-three-milk-cake.jpg",
+      "imageSource": "/assets/renders/cake-three-milk-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-lotus-three-milk-cake",
+      "category": "cakes",
+      "name": "Lotus three milk cake",
+      "sourceSerial": "17",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 1100
+        },
+        {
+          "label": "2 Pound",
+          "amount": 2400
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-lotus-three-milk-cake.webp",
+      "model": "/models/cake-lotus-three-milk-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#b97b45",
+        "accentColor": "#ead7b8",
+        "topping": "caramel glaze",
+        "prompt": "A round Lotus three milk cake with a smooth caramel glaze and pale cream sides, very restrained decoration, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-lotus-three-milk-cake.webp",
+      "posterSource": "/assets/renders/cake-lotus-three-milk-cake.jpg",
+      "imageSource": "/assets/renders/cake-lotus-three-milk-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-dream-cake",
+      "category": "cakes",
+      "name": "Dream Cake",
+      "sourceSerial": "18",
+      "variants": [
+        {
+          "label": "1 Pound",
+          "amount": 1200
+        },
+        {
+          "label": "2 Pound",
+          "amount": 2500
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-dream-cake.webp",
+      "model": "/models/cake-dream-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#e8d9c7",
+        "accentColor": "#b58b6c",
+        "topping": "minimal cream",
+        "prompt": "A restrained round cake with neutral cream frosting and a simple smooth top, category-level representative image because the menu gives no flavour or decoration details",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-dream-cake.webp",
+      "posterSource": "/assets/renders/cake-dream-cake.jpg",
+      "imageSource": "/assets/renders/cake-dream-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-ferrero-classic",
+      "category": "cakes",
+      "name": "Ferrero Classic",
+      "sourceSerial": "19",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2500
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-ferrero-classic.webp",
+      "model": "/models/cake-ferrero-classic.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#b98a70",
+        "accentColor": "#5a3528",
+        "topping": "hazelnut chocolates",
+        "prompt": "A round Ferrero Classic cake with light milk-chocolate frosting and a few wrapped hazelnut chocolates on top, no brand lettering, minimal decoration",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-ferrero-classic.webp",
+      "posterSource": "/assets/renders/cake-ferrero-classic.jpg",
+      "imageSource": "/assets/renders/cake-ferrero-classic.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-kunafa-cake",
+      "category": "cakes",
+      "name": "Kunafa Cake",
+      "sourceSerial": "20",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2500
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-kunafa-cake.webp",
+      "model": "/models/cake-kunafa-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#3d2925",
+        "accentColor": "#c58b4d",
+        "topping": "toasted pastry strands",
+        "prompt": "A round Kunafa cake with dark chocolate frosting and a small neat portion of crisp golden pastry strands on top, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-kunafa-cake.webp",
+      "posterSource": "/assets/renders/cake-kunafa-cake.jpg",
+      "imageSource": "/assets/renders/cake-kunafa-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-pistachio-three-milk-cake",
+      "category": "cakes",
+      "name": "Pistachio three milk cake",
+      "sourceSerial": "21",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2700
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-pistachio-three-milk-cake.webp",
+      "model": "/models/cake-pistachio-three-milk-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#a8ad7a",
+        "accentColor": "#e5ddc4",
+        "topping": "pistachio crumb",
+        "prompt": "A round pistachio three milk cake with muted pistachio-green frosting and a little fine pistachio crumb on top, no other decorations",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-pistachio-three-milk-cake.webp",
+      "posterSource": "/assets/renders/cake-pistachio-three-milk-cake.jpg",
+      "imageSource": "/assets/renders/cake-pistachio-three-milk-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-raffaello-cake",
+      "category": "cakes",
+      "name": "Raffaello cake",
+      "sourceSerial": "22",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2600
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-raffaello-cake.webp",
+      "model": "/models/cake-raffaello-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#8a624d",
+        "accentColor": "#f1e7d7",
+        "topping": "cream swirl and coconut",
+        "prompt": "A round Raffaello cake with light brown frosting, a neat white cream swirl and a subtle coconut finish, no extra decorations, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-raffaello-cake.webp",
+      "posterSource": "/assets/renders/cake-raffaello-cake.jpg",
+      "imageSource": "/assets/renders/cake-raffaello-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-creamy-marble-cake",
+      "category": "cakes",
+      "name": "Creamy Marble cake",
+      "sourceSerial": "26",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2550
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-creamy-marble-cake.webp",
+      "model": "/models/cake-creamy-marble-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#eee5d7",
+        "accentColor": "#3b2a27",
+        "topping": "chocolate lattice",
+        "prompt": "A round creamy marble cake with ivory frosting and a thin dark-chocolate lattice across the top, simple sides, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-creamy-marble-cake.webp",
+      "posterSource": "/assets/renders/cake-creamy-marble-cake.jpg",
+      "imageSource": "/assets/renders/cake-creamy-marble-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-golden-honey-cake",
+      "category": "cakes",
+      "name": "Golden Honey Cake",
+      "sourceSerial": "24",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 2800
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-golden-honey-cake.webp",
+      "model": "/models/cake-golden-honey-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#f0e5d2",
+        "accentColor": "#c8923e",
+        "topping": "honey glaze",
+        "prompt": "A round Golden Honey cake with ivory frosting and a subtle golden honey glaze on top, minimal decoration, no lettering",
+        "reference": "menu plus display-case photograph"
+      },
+      "poster": "/assets/optimized/posters/cake-golden-honey-cake.webp",
+      "posterSource": "/assets/renders/cake-golden-honey-cake.jpg",
+      "imageSource": "/assets/renders/cake-golden-honey-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cake-ferrero-rocher-cake",
+      "category": "cakes",
+      "name": "Ferrero Rocher Cake",
+      "sourceSerial": "25",
+      "variants": [
+        {
+          "label": "2 Pound",
+          "amount": 3000
+        }
+      ],
+      "image": "/assets/optimized/menu/cake-ferrero-rocher-cake.webp",
+      "model": "/models/cake-ferrero-rocher-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-17-428_com.whatsapp.jpg",
+      "visual": {
+        "shape": "round-cake",
+        "baseColor": "#5a382c",
+        "accentColor": "#c7a26d",
+        "topping": "hazelnut chocolates",
+        "prompt": "A round Ferrero Rocher cake with dark milk-chocolate frosting and a few hazelnut chocolates on top, restrained decoration, no brand lettering",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cake-ferrero-rocher-cake.webp",
+      "posterSource": "/assets/renders/cake-ferrero-rocher-cake.jpg",
+      "imageSource": "/assets/renders/cake-ferrero-rocher-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-ferrero-rocher",
+      "category": "cup-cakes",
+      "name": "Ferrero Rocher",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-ferrero-rocher.webp",
+      "model": "/models/cupcake-ferrero-rocher.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#5a382c",
+        "accentColor": "#d4b28a",
+        "topping": "hazelnut chocolate",
+        "prompt": "A chocolate cupcake with a neat cream swirl and one hazelnut chocolate on top, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-ferrero-rocher.webp",
+      "posterSource": "/assets/renders/cupcake-ferrero-rocher.jpg",
+      "imageSource": "/assets/renders/cupcake-ferrero-rocher.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-nutella",
+      "category": "cup-cakes",
+      "name": "Nutella",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-nutella.webp",
+      "model": "/models/cupcake-nutella.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#6a4132",
+        "accentColor": "#3e2722",
+        "topping": "hazelnut swirl",
+        "prompt": "A chocolate cupcake with a smooth chocolate-hazelnut frosting swirl, no extra toppings, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-nutella.webp",
+      "posterSource": "/assets/renders/cupcake-nutella.jpg",
+      "imageSource": "/assets/renders/cupcake-nutella.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-red-velvet",
+      "category": "cup-cakes",
+      "name": "Red Velvet",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-red-velvet.webp",
+      "model": "/models/cupcake-red-velvet.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#8f3538",
+        "accentColor": "#f0e4d5",
+        "topping": "red crumb and cream",
+        "prompt": "A red velvet cupcake with pale frosting and a small amount of red cake crumb on top, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-red-velvet.webp",
+      "posterSource": "/assets/renders/cupcake-red-velvet.jpg",
+      "imageSource": "/assets/renders/cupcake-red-velvet.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-caramel",
+      "category": "cup-cakes",
+      "name": "Caramel",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-caramel.webp",
+      "model": "/models/cupcake-caramel.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#c18a52",
+        "accentColor": "#eee0c8",
+        "topping": "caramel swirl",
+        "prompt": "A golden cupcake with a smooth caramel frosting swirl, no extra toppings, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-caramel.webp",
+      "posterSource": "/assets/renders/cupcake-caramel.jpg",
+      "imageSource": "/assets/renders/cupcake-caramel.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-lotus-biscoff",
+      "category": "cup-cakes",
+      "name": "Lotus Biscoff",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-lotus-biscoff.webp",
+      "model": "/models/cupcake-lotus-biscoff.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#b77b45",
+        "accentColor": "#ead9bd",
+        "topping": "biscuit crumb",
+        "prompt": "A caramel cupcake with pale frosting and a small caramelized biscuit crumb topping, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-lotus-biscoff.webp",
+      "posterSource": "/assets/renders/cupcake-lotus-biscoff.jpg",
+      "imageSource": "/assets/renders/cupcake-lotus-biscoff.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-oreo-cookie",
+      "category": "cup-cakes",
+      "name": "Oreo cookie",
+      "sourceSerial": "6",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-oreo-cookie.webp",
+      "model": "/models/cupcake-oreo-cookie.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#3b2d2a",
+        "accentColor": "#eee5d7",
+        "topping": "cookie pieces",
+        "prompt": "A cookies-and-cream cupcake with pale frosting and a few dark sandwich cookie pieces, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-oreo-cookie.webp",
+      "posterSource": "/assets/renders/cupcake-oreo-cookie.jpg",
+      "imageSource": "/assets/renders/cupcake-oreo-cookie.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-cadbury",
+      "category": "cup-cakes",
+      "name": "Cadbury",
+      "sourceSerial": "7",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-cadbury.webp",
+      "model": "/models/cupcake-cadbury.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#5a3429",
+        "accentColor": "#7a4a38",
+        "topping": "chocolate swirl",
+        "prompt": "A chocolate cupcake with a simple milk-chocolate frosting swirl, no brand lettering, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-cadbury.webp",
+      "posterSource": "/assets/renders/cupcake-cadbury.jpg",
+      "imageSource": "/assets/renders/cupcake-cadbury.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cupcake-lite-coffee",
+      "category": "cup-cakes",
+      "name": "Lite coffee",
+      "sourceSerial": "8",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/cupcake-lite-coffee.webp",
+      "model": "/models/cupcake-lite-coffee.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cupcake",
+        "baseColor": "#b89a7d",
+        "accentColor": "#e9dcc8",
+        "topping": "coffee cream",
+        "prompt": "A light coffee cupcake with a pale coffee-cream frosting swirl, no extra toppings, single cupcake, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cupcake-lite-coffee.webp",
+      "posterSource": "/assets/renders/cupcake-lite-coffee.jpg",
+      "imageSource": "/assets/renders/cupcake-lite-coffee.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-galaxy",
+      "category": "sundae",
+      "name": "Galaxy",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-galaxy.webp",
+      "model": "/models/sundae-galaxy.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#4a2d27",
+        "accentColor": "#2e2020",
+        "topping": "chocolate sauce",
+        "prompt": "A glass sundae with vanilla ice cream and dark chocolate sauce, simple spoon, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-galaxy.webp",
+      "posterSource": "/assets/renders/sundae-galaxy.jpg",
+      "imageSource": "/assets/renders/sundae-galaxy.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-nutell",
+      "category": "sundae",
+      "name": "Nutell",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-nutell.webp",
+      "model": "/models/sundae-nutell.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#5a382c",
+        "accentColor": "#5a382c",
+        "topping": "hazelnut chocolate",
+        "prompt": "A glass sundae with ice cream and chocolate-hazelnut sauce, minimal topping, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-nutell.webp",
+      "posterSource": "/assets/renders/sundae-nutell.jpg",
+      "imageSource": "/assets/renders/sundae-nutell.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-three-milk",
+      "category": "sundae",
+      "name": "Three milk",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-three-milk.webp",
+      "model": "/models/sundae-three-milk.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#eee2cd",
+        "accentColor": "#c69a6b",
+        "topping": "cream and caramel",
+        "prompt": "A glass sundae with pale cream and a light caramel drizzle, no fruit, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-three-milk.webp",
+      "posterSource": "/assets/renders/sundae-three-milk.jpg",
+      "imageSource": "/assets/renders/sundae-three-milk.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-lotus-three-milk",
+      "category": "sundae",
+      "name": "Lotus three milk",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-lotus-three-milk.webp",
+      "model": "/models/sundae-lotus-three-milk.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#c18a52",
+        "accentColor": "#b77b45",
+        "topping": "caramel and biscuit",
+        "prompt": "A glass sundae with cream, caramel drizzle and a small biscuit crumb topping, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-lotus-three-milk.webp",
+      "posterSource": "/assets/renders/sundae-lotus-three-milk.jpg",
+      "imageSource": "/assets/renders/sundae-lotus-three-milk.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-red-velvet",
+      "category": "sundae",
+      "name": "Red velvet",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-red-velvet.webp",
+      "model": "/models/sundae-red-velvet.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#8f3538",
+        "accentColor": "#f0e4d5",
+        "topping": "red cake and cream",
+        "prompt": "A glass sundae with cream and small red velvet cake pieces, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-red-velvet.webp",
+      "posterSource": "/assets/renders/sundae-red-velvet.jpg",
+      "imageSource": "/assets/renders/sundae-red-velvet.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-lotus-biscoff",
+      "category": "sundae",
+      "name": "Lotus Biscoff",
+      "sourceSerial": "6",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-lotus-biscoff.webp",
+      "model": "/models/sundae-lotus-biscoff.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#b77b45",
+        "accentColor": "#b77b45",
+        "topping": "caramel and biscuit",
+        "prompt": "A glass sundae with caramel sauce and caramelized biscuit pieces, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-lotus-biscoff.webp",
+      "posterSource": "/assets/renders/sundae-lotus-biscoff.jpg",
+      "imageSource": "/assets/renders/sundae-lotus-biscoff.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "sundae-salted-caramel",
+      "category": "sundae",
+      "name": "Salted caramel",
+      "sourceSerial": "7",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/sundae-salted-caramel.webp",
+      "model": "/models/sundae-salted-caramel.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "sundae",
+        "baseColor": "#c18a52",
+        "accentColor": "#b8733f",
+        "topping": "caramel sauce",
+        "prompt": "A glass sundae with vanilla ice cream and smooth salted caramel sauce, no salt crystals, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/sundae-salted-caramel.webp",
+      "posterSource": "/assets/renders/sundae-salted-caramel.jpg",
+      "imageSource": "/assets/renders/sundae-salted-caramel.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "muffin-chocolate-chip",
+      "category": "muffins",
+      "name": "Chocolate chip",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 170
+        }
+      ],
+      "image": "/assets/optimized/menu/muffin-chocolate-chip.webp",
+      "model": "/models/muffin-chocolate-chip.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "muffin",
+        "baseColor": "#8a5a35",
+        "accentColor": "#3b2724",
+        "topping": "chocolate chips",
+        "prompt": "A golden chocolate-chip muffin with visible chocolate chips, single muffin, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/muffin-chocolate-chip.webp",
+      "posterSource": "/assets/renders/muffin-chocolate-chip.jpg",
+      "imageSource": "/assets/renders/muffin-chocolate-chip.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "muffin-nutella",
+      "category": "muffins",
+      "name": "Nutella",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 170
+        }
+      ],
+      "image": "/assets/optimized/menu/muffin-nutella.webp",
+      "model": "/models/muffin-nutella.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "muffin",
+        "baseColor": "#a87345",
+        "accentColor": "#5a382c",
+        "topping": "hazelnut swirl",
+        "prompt": "A golden muffin with a subtle chocolate-hazelnut swirl on top, single muffin, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/muffin-nutella.webp",
+      "posterSource": "/assets/renders/muffin-nutella.jpg",
+      "imageSource": "/assets/renders/muffin-nutella.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "muffin-banana",
+      "category": "muffins",
+      "name": "Banana",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 170
+        }
+      ],
+      "image": "/assets/optimized/menu/muffin-banana.webp",
+      "model": "/models/muffin-banana.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "muffin",
+        "baseColor": "#c79a58",
+        "accentColor": "#e0bc7a",
+        "topping": "plain golden top",
+        "prompt": "A simple golden banana muffin with a lightly cracked top, no nuts, single muffin, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/muffin-banana.webp",
+      "posterSource": "/assets/renders/muffin-banana.jpg",
+      "imageSource": "/assets/renders/muffin-banana.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "muffin-blueberry",
+      "category": "muffins",
+      "name": "Blueberry",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 170
+        }
+      ],
+      "image": "/assets/optimized/menu/muffin-blueberry.webp",
+      "model": "/models/muffin-blueberry.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "muffin",
+        "baseColor": "#b98a58",
+        "accentColor": "#4c5068",
+        "topping": "blueberries",
+        "prompt": "A golden blueberry muffin with visible blueberries in the crumb and on top, single muffin, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/muffin-blueberry.webp",
+      "posterSource": "/assets/renders/muffin-blueberry.jpg",
+      "imageSource": "/assets/renders/muffin-blueberry.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-ferrero-rocher",
+      "category": "donuts-mini",
+      "name": "Ferrero Rocher",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-ferrero-rocher.webp",
+      "model": "/models/donut-ferrero-rocher.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#5a382c",
+        "accentColor": "#c7a26d",
+        "topping": "hazelnut chocolate",
+        "prompt": "A mini ring donut with milk-chocolate glaze and a little chopped hazelnut chocolate, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-ferrero-rocher.webp",
+      "posterSource": "/assets/renders/donut-ferrero-rocher.jpg",
+      "imageSource": "/assets/renders/donut-ferrero-rocher.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-lotus",
+      "category": "donuts-mini",
+      "name": "Lotus",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-lotus.webp",
+      "model": "/models/donut-lotus.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#b77b45",
+        "accentColor": "#e7d3b3",
+        "topping": "caramel biscuit",
+        "prompt": "A mini ring donut with caramel glaze and a little caramelized biscuit crumb, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-lotus.webp",
+      "posterSource": "/assets/renders/donut-lotus.jpg",
+      "imageSource": "/assets/renders/donut-lotus.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-oreo",
+      "category": "donuts-mini",
+      "name": "Oreo",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-oreo.webp",
+      "model": "/models/donut-oreo.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#eee5d7",
+        "accentColor": "#332927",
+        "topping": "cookie pieces",
+        "prompt": "A mini ring donut with white icing and dark sandwich cookie crumbs, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-oreo.webp",
+      "posterSource": "/assets/renders/donut-oreo.jpg",
+      "imageSource": "/assets/renders/donut-oreo.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-plain-chocolate",
+      "category": "donuts-mini",
+      "name": "Plain chocolate",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-plain-chocolate.webp",
+      "model": "/models/donut-plain-chocolate.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#4a2d27",
+        "accentColor": "#2f2220",
+        "topping": "chocolate glaze",
+        "prompt": "A mini ring donut with a plain smooth chocolate glaze, no toppings, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-plain-chocolate.webp",
+      "posterSource": "/assets/renders/donut-plain-chocolate.jpg",
+      "imageSource": "/assets/renders/donut-plain-chocolate.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-kitkat",
+      "category": "donuts-mini",
+      "name": "Kitkat",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-kitkat.webp",
+      "model": "/models/donut-kitkat.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#5a382c",
+        "accentColor": "#b68a55",
+        "topping": "wafer pieces",
+        "prompt": "A mini ring donut with chocolate glaze and a few small wafer pieces, no logo lettering, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-kitkat.webp",
+      "posterSource": "/assets/renders/donut-kitkat.jpg",
+      "imageSource": "/assets/renders/donut-kitkat.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-pista",
+      "category": "donuts-mini",
+      "name": "Pista",
+      "sourceSerial": "6",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-pista.webp",
+      "model": "/models/donut-pista.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#a8ad7a",
+        "accentColor": "#e5ddc4",
+        "topping": "pistachio crumb",
+        "prompt": "A mini ring donut with pale pistachio icing and fine pistachio crumbs, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-pista.webp",
+      "posterSource": "/assets/renders/donut-pista.jpg",
+      "imageSource": "/assets/renders/donut-pista.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-glazed",
+      "category": "donuts-mini",
+      "name": "Glazed",
+      "sourceSerial": "7",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-glazed.webp",
+      "model": "/models/donut-glazed.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#d7a45f",
+        "accentColor": "#f2e5cf",
+        "topping": "sugar glaze",
+        "prompt": "A classic mini ring donut with a thin translucent sugar glaze, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-glazed.webp",
+      "posterSource": "/assets/renders/donut-glazed.jpg",
+      "imageSource": "/assets/renders/donut-glazed.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "donut-red-velvet",
+      "category": "donuts-mini",
+      "name": "Red velvet",
+      "sourceSerial": "8",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/donut-red-velvet.webp",
+      "model": "/models/donut-red-velvet.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "donut",
+        "baseColor": "#8f3538",
+        "accentColor": "#e8d7c7",
+        "topping": "red glaze",
+        "prompt": "A mini ring donut with muted red velvet icing and a plain finish, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/donut-red-velvet.webp",
+      "posterSource": "/assets/renders/donut-red-velvet.jpg",
+      "imageSource": "/assets/renders/donut-red-velvet.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-molten-lava-cup",
+      "category": "desserts",
+      "name": "Molten Lava Cup",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-molten-lava-cup.webp",
+      "model": "/models/dessert-molten-lava-cup.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "lava-cup",
+        "baseColor": "#3b2724",
+        "accentColor": "#6b3e2e",
+        "topping": "molten chocolate",
+        "prompt": "A small chocolate molten lava cake in a simple ramekin with a soft molten center, no ice cream, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-molten-lava-cup.webp",
+      "posterSource": "/assets/renders/dessert-molten-lava-cup.jpg",
+      "imageSource": "/assets/renders/dessert-molten-lava-cup.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-truffle-chocolate-tart",
+      "category": "desserts",
+      "name": "Truffle chocolate Tart",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-truffle-chocolate-tart.webp",
+      "model": "/models/dessert-truffle-chocolate-tart.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "tart",
+        "baseColor": "#4a2d27",
+        "accentColor": "#b98a58",
+        "topping": "chocolate truffle",
+        "prompt": "A small round chocolate truffle tart with a crisp pastry shell and smooth dark filling, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-truffle-chocolate-tart.webp",
+      "posterSource": "/assets/renders/dessert-truffle-chocolate-tart.jpg",
+      "imageSource": "/assets/renders/dessert-truffle-chocolate-tart.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-walnut-tart",
+      "category": "desserts",
+      "name": "Walnut Tart",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-walnut-tart.webp",
+      "model": "/models/dessert-walnut-tart.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "tart",
+        "baseColor": "#b98a58",
+        "accentColor": "#6b4a2e",
+        "topping": "walnuts",
+        "prompt": "A small round walnut tart with a golden pastry shell and whole and chopped walnuts, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-walnut-tart.webp",
+      "posterSource": "/assets/renders/dessert-walnut-tart.jpg",
+      "imageSource": "/assets/renders/dessert-walnut-tart.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-apple-pie",
+      "category": "desserts",
+      "name": "Apple Pie",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 350
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-apple-pie.webp",
+      "model": "/models/dessert-apple-pie.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "pie",
+        "baseColor": "#c7934f",
+        "accentColor": "#e0bc7a",
+        "topping": "apple filling",
+        "prompt": "A small classic apple pie with a golden vented pastry top, no lattice, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-apple-pie.webp",
+      "posterSource": "/assets/renders/dessert-apple-pie.jpg",
+      "imageSource": "/assets/renders/dessert-apple-pie.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-golden-honey-slice",
+      "category": "desserts",
+      "name": "Golden Honey Slice",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 380
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-golden-honey-slice.webp",
+      "model": "/models/dessert-golden-honey-slice.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "slice",
+        "baseColor": "#d5a34f",
+        "accentColor": "#f0d58a",
+        "topping": "honey layers",
+        "prompt": "A neat rectangular golden honey slice with thin layered pastry and a glossy honey top, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-golden-honey-slice.webp",
+      "posterSource": "/assets/renders/dessert-golden-honey-slice.jpg",
+      "imageSource": "/assets/renders/dessert-golden-honey-slice.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-eclair-cream-puff",
+      "category": "desserts",
+      "name": "Eclair (cream puff)",
+      "sourceSerial": "6",
+      "variants": [
+        {
+          "label": "",
+          "amount": 250
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-eclair-cream-puff.webp",
+      "model": "/models/dessert-eclair-cream-puff.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "eclair",
+        "baseColor": "#6b4530",
+        "accentColor": "#f0e4d5",
+        "topping": "cream filling",
+        "prompt": "A chocolate-topped eclair with a visible cream filling, simple oblong pastry, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-eclair-cream-puff.webp",
+      "posterSource": "/assets/renders/dessert-eclair-cream-puff.jpg",
+      "imageSource": "/assets/renders/dessert-eclair-cream-puff.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-cream-roll",
+      "category": "desserts",
+      "name": "Cream Roll",
+      "sourceSerial": "7",
+      "variants": [
+        {
+          "label": "",
+          "amount": 150
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-cream-roll.webp",
+      "model": "/models/dessert-cream-roll.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "roll",
+        "baseColor": "#d5a45f",
+        "accentColor": "#f2e7d7",
+        "topping": "cream filling",
+        "prompt": "A golden cream roll pastry with a visible spiral of pale cream at one end, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-cream-roll.webp",
+      "posterSource": "/assets/renders/dessert-cream-roll.jpg",
+      "imageSource": "/assets/renders/dessert-cream-roll.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dessert-macaroons",
+      "category": "desserts",
+      "name": "Macaroons",
+      "sourceSerial": "8",
+      "variants": [
+        {
+          "label": "",
+          "amount": 200
+        }
+      ],
+      "image": "/assets/optimized/menu/dessert-macaroons.webp",
+      "model": "/models/dessert-macaroons.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "macaroons",
+        "baseColor": "#d8b9a5",
+        "accentColor": "#f0e4d5",
+        "topping": "neutral filling",
+        "prompt": "Three plain almond-colored macaroons with neutral filling, no artificial bright colors, no flavor claims, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dessert-macaroons.webp",
+      "posterSource": "/assets/renders/dessert-macaroons.jpg",
+      "imageSource": "/assets/renders/dessert-macaroons.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cookie-nutella-filled",
+      "category": "cookies",
+      "name": "Nutella filled",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 280
+        }
+      ],
+      "image": "/assets/optimized/menu/cookie-nutella-filled.webp",
+      "model": "/models/cookie-nutella-filled.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cookie",
+        "baseColor": "#b98552",
+        "accentColor": "#4a2d27",
+        "topping": "hazelnut filling",
+        "prompt": "A round golden cookie with a visible chocolate-hazelnut filling center, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cookie-nutella-filled.webp",
+      "posterSource": "/assets/renders/cookie-nutella-filled.jpg",
+      "imageSource": "/assets/renders/cookie-nutella-filled.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cookie-lotus-filled",
+      "category": "cookies",
+      "name": "Lotus filled",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 280
+        }
+      ],
+      "image": "/assets/optimized/menu/cookie-lotus-filled.webp",
+      "model": "/models/cookie-lotus-filled.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cookie",
+        "baseColor": "#b98552",
+        "accentColor": "#b77b45",
+        "topping": "caramel biscuit filling",
+        "prompt": "A round golden cookie with a visible caramel biscuit filling center, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cookie-lotus-filled.webp",
+      "posterSource": "/assets/renders/cookie-lotus-filled.jpg",
+      "imageSource": "/assets/renders/cookie-lotus-filled.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cookie-red-velvet",
+      "category": "cookies",
+      "name": "Red velvet",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 280
+        }
+      ],
+      "image": "/assets/optimized/menu/cookie-red-velvet.webp",
+      "model": "/models/cookie-red-velvet.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cookie",
+        "baseColor": "#8f3538",
+        "accentColor": "#b85b5b",
+        "topping": "red crackled crumb",
+        "prompt": "A plain red velvet cookie with a softly crackled top, no chips or icing, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cookie-red-velvet.webp",
+      "posterSource": "/assets/renders/cookie-red-velvet.jpg",
+      "imageSource": "/assets/renders/cookie-red-velvet.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cookie-choco-chip",
+      "category": "cookies",
+      "name": "Choco Chip",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 280
+        }
+      ],
+      "image": "/assets/optimized/menu/cookie-choco-chip.webp",
+      "model": "/models/cookie-choco-chip.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cookie",
+        "baseColor": "#c7934f",
+        "accentColor": "#3b2724",
+        "topping": "chocolate chips",
+        "prompt": "A golden chocolate-chip cookie with visible dark chocolate chips, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cookie-choco-chip.webp",
+      "posterSource": "/assets/renders/cookie-choco-chip.jpg",
+      "imageSource": "/assets/renders/cookie-choco-chip.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cookie-smile-shape-cookie",
+      "category": "cookies",
+      "name": "Smile shape cookie",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 150
+        }
+      ],
+      "image": "/assets/optimized/menu/cookie-smile-shape-cookie.webp",
+      "model": "/models/cookie-smile-shape-cookie.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "smile-cookie",
+        "baseColor": "#d5a45f",
+        "accentColor": "#b77b45",
+        "topping": "smile shape",
+        "prompt": "A plain golden shortbread cookie shaped like a simple smiling face, no icing and no text, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cookie-smile-shape-cookie.webp",
+      "posterSource": "/assets/renders/cookie-smile-shape-cookie.jpg",
+      "imageSource": "/assets/renders/cookie-smile-shape-cookie.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "biscuit-mix-1-kg",
+      "category": "biscuits",
+      "name": "Mix (1 Kg)",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "1 Kg",
+          "amount": 1500
+        }
+      ],
+      "image": "/assets/optimized/menu/biscuit-mix-1-kg.webp",
+      "model": "/models/biscuit-mix-1-kg.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "biscuit-mix",
+        "baseColor": "#c7934f",
+        "accentColor": "#6b4530",
+        "topping": "assorted plain biscuits",
+        "prompt": "A neat assortment of plain golden tea biscuits and simple cookies, no packaging and no text, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/biscuit-mix-1-kg.webp",
+      "posterSource": "/assets/renders/biscuit-mix-1-kg.jpg",
+      "imageSource": "/assets/renders/biscuit-mix-1-kg.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "biscuit-sugar-free-oats-rusk-1-kg",
+      "category": "biscuits",
+      "name": "Sugar Free oats rusk (1 Kg)",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "1 Kg",
+          "amount": 1700
+        }
+      ],
+      "image": "/assets/optimized/menu/biscuit-sugar-free-oats-rusk-1-kg.webp",
+      "model": "/models/biscuit-sugar-free-oats-rusk-1-kg.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "rusk",
+        "baseColor": "#c49a62",
+        "accentColor": "#e0bc7a",
+        "topping": "oat rusk slices",
+        "prompt": "A small pile of golden sliced oat rusk with a coarse crisp crumb, no packaging and no text, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/biscuit-sugar-free-oats-rusk-1-kg.webp",
+      "posterSource": "/assets/renders/biscuit-sugar-free-oats-rusk-1-kg.jpg",
+      "imageSource": "/assets/renders/biscuit-sugar-free-oats-rusk-1-kg.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "biscuit-special-biscuit-1-kg",
+      "category": "biscuits",
+      "name": "Special Biscuit (1 Kg)",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "1 Kg",
+          "amount": 1700
+        }
+      ],
+      "image": "/assets/optimized/menu/biscuit-special-biscuit-1-kg.webp",
+      "model": "/models/biscuit-special-biscuit-1-kg.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "biscuit-mix",
+        "baseColor": "#d0a05c",
+        "accentColor": "#b77b45",
+        "topping": "simple tea biscuits",
+        "prompt": "A neat pile of simple round golden tea biscuits, category-level representative image, no packaging and no text, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/biscuit-special-biscuit-1-kg.webp",
+      "posterSource": "/assets/renders/biscuit-special-biscuit-1-kg.jpg",
+      "imageSource": "/assets/renders/biscuit-special-biscuit-1-kg.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cheesecake-lotus-cheese",
+      "category": "mini-cheese-cakes",
+      "name": "Lotus cheese",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 400
+        }
+      ],
+      "image": "/assets/optimized/menu/cheesecake-lotus-cheese.webp",
+      "model": "/models/cheesecake-lotus-cheese.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cheesecake",
+        "baseColor": "#e7d4b5",
+        "accentColor": "#b77b45",
+        "topping": "caramel biscuit",
+        "prompt": "A mini round cheesecake with caramel topping and caramelized biscuit crumbs, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cheesecake-lotus-cheese.webp",
+      "posterSource": "/assets/renders/cheesecake-lotus-cheese.jpg",
+      "imageSource": "/assets/renders/cheesecake-lotus-cheese.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cheesecake-strawberry-cheese",
+      "category": "mini-cheese-cakes",
+      "name": "Strawberry cheese",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 400
+        }
+      ],
+      "image": "/assets/optimized/menu/cheesecake-strawberry-cheese.webp",
+      "model": "/models/cheesecake-strawberry-cheese.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cheesecake",
+        "baseColor": "#eee0cf",
+        "accentColor": "#a83f45",
+        "topping": "strawberry",
+        "prompt": "A mini round cheesecake with a simple strawberry topping, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cheesecake-strawberry-cheese.webp",
+      "posterSource": "/assets/renders/cheesecake-strawberry-cheese.jpg",
+      "imageSource": "/assets/renders/cheesecake-strawberry-cheese.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "cheesecake-blueberry-cheese-cake",
+      "category": "mini-cheese-cakes",
+      "name": "Blueberry cheese cake",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 400
+        }
+      ],
+      "image": "/assets/optimized/menu/cheesecake-blueberry-cheese-cake.webp",
+      "model": "/models/cheesecake-blueberry-cheese-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-18-855_com.whatsapp.jpg",
+      "visual": {
+        "shape": "cheesecake",
+        "baseColor": "#eee0cf",
+        "accentColor": "#4c5068",
+        "topping": "blueberries",
+        "prompt": "A mini round cheesecake with a simple blueberry topping, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/cheesecake-blueberry-cheese-cake.webp",
+      "posterSource": "/assets/renders/cheesecake-blueberry-cheese-cake.jpg",
+      "imageSource": "/assets/renders/cheesecake-blueberry-cheese-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "brownie-cadbury",
+      "category": "brownies",
+      "name": "Cadbury",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/brownie-cadbury.webp",
+      "model": "/models/brownie-cadbury.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "brownie",
+        "baseColor": "#3b2724",
+        "accentColor": "#6b3e2e",
+        "topping": "chocolate drizzle",
+        "prompt": "A square fudgy chocolate brownie with a simple chocolate drizzle, no brand lettering, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/brownie-cadbury.webp",
+      "posterSource": "/assets/renders/brownie-cadbury.jpg",
+      "imageSource": "/assets/renders/brownie-cadbury.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "brownie-nutella-belgian",
+      "category": "brownies",
+      "name": "Nutella Belgian",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/brownie-nutella-belgian.webp",
+      "model": "/models/brownie-nutella-belgian.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "brownie",
+        "baseColor": "#4a2d27",
+        "accentColor": "#8a5a3c",
+        "topping": "hazelnut swirl",
+        "prompt": "A square Belgian-style brownie with a chocolate-hazelnut swirl on top, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/brownie-nutella-belgian.webp",
+      "posterSource": "/assets/renders/brownie-nutella-belgian.jpg",
+      "imageSource": "/assets/renders/brownie-nutella-belgian.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "brownie-hershey-s-fudge",
+      "category": "brownies",
+      "name": "Hershey's Fudge",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 180
+        }
+      ],
+      "image": "/assets/optimized/menu/brownie-hershey-s-fudge.webp",
+      "model": "/models/brownie-hershey-s-fudge.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "brownie",
+        "baseColor": "#352321",
+        "accentColor": "#5a382c",
+        "topping": "fudge drizzle",
+        "prompt": "A square fudgy brownie with a smooth dark chocolate drizzle, no brand lettering, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/brownie-hershey-s-fudge.webp",
+      "posterSource": "/assets/renders/brownie-hershey-s-fudge.jpg",
+      "imageSource": "/assets/renders/brownie-hershey-s-fudge.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "brownie-special-fudge-brownie",
+      "category": "brownies",
+      "name": "Special Fudge Brownie",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 250
+        }
+      ],
+      "image": "/assets/optimized/menu/brownie-special-fudge-brownie.webp",
+      "model": "/models/brownie-special-fudge-brownie.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "brownie",
+        "baseColor": "#352321",
+        "accentColor": "#6b3e2e",
+        "topping": "dense fudge crumb",
+        "prompt": "A thick square special fudge brownie with a dense crumb and crackled top, no extra toppings, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/brownie-special-fudge-brownie.webp",
+      "posterSource": "/assets/renders/brownie-special-fudge-brownie.jpg",
+      "imageSource": "/assets/renders/brownie-special-fudge-brownie.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "brownie-special-nutella-brownie",
+      "category": "brownies",
+      "name": "Special Nutella Brownie",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 250
+        }
+      ],
+      "image": "/assets/optimized/menu/brownie-special-nutella-brownie.webp",
+      "model": "/models/brownie-special-nutella-brownie.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "brownie",
+        "baseColor": "#3b2724",
+        "accentColor": "#8a5a3c",
+        "topping": "hazelnut swirl",
+        "prompt": "A thick square brownie with a generous chocolate-hazelnut swirl, no other toppings, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/brownie-special-nutella-brownie.webp",
+      "posterSource": "/assets/renders/brownie-special-nutella-brownie.jpg",
+      "imageSource": "/assets/renders/brownie-special-nutella-brownie.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dry-cake-vanilla",
+      "category": "dry-cakes",
+      "name": "Vanilla",
+      "sourceSerial": "1",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dry-cake-vanilla.webp",
+      "model": "/models/dry-cake-vanilla.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "dry-cake",
+        "baseColor": "#d8b77a",
+        "accentColor": "#f0d58a",
+        "topping": "plain crumb",
+        "prompt": "A simple round vanilla dry cake with a plain golden crumb, no icing, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dry-cake-vanilla.webp",
+      "posterSource": "/assets/renders/dry-cake-vanilla.jpg",
+      "imageSource": "/assets/renders/dry-cake-vanilla.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dry-cake-chocolate",
+      "category": "dry-cakes",
+      "name": "Chocolate",
+      "sourceSerial": "2",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dry-cake-chocolate.webp",
+      "model": "/models/dry-cake-chocolate.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "dry-cake",
+        "baseColor": "#5a382c",
+        "accentColor": "#3b2724",
+        "topping": "chocolate crumb",
+        "prompt": "A simple round chocolate dry cake with a plain dark crumb, no icing, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dry-cake-chocolate.webp",
+      "posterSource": "/assets/renders/dry-cake-chocolate.jpg",
+      "imageSource": "/assets/renders/dry-cake-chocolate.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dry-cake-fruit-cake",
+      "category": "dry-cakes",
+      "name": "Fruit Cake",
+      "sourceSerial": "3",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dry-cake-fruit-cake.webp",
+      "model": "/models/dry-cake-fruit-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "dry-cake",
+        "baseColor": "#8a5a35",
+        "accentColor": "#d8b47a",
+        "topping": "mixed dry fruit",
+        "prompt": "A simple round fruit dry cake with visible mixed dry fruit in the crumb, no icing, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dry-cake-fruit-cake.webp",
+      "posterSource": "/assets/renders/dry-cake-fruit-cake.jpg",
+      "imageSource": "/assets/renders/dry-cake-fruit-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dry-cake-banana-cake",
+      "category": "dry-cakes",
+      "name": "Banana Cake",
+      "sourceSerial": "4",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dry-cake-banana-cake.webp",
+      "model": "/models/dry-cake-banana-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "dry-cake",
+        "baseColor": "#c79a58",
+        "accentColor": "#e0bc7a",
+        "topping": "golden crumb",
+        "prompt": "A simple round banana dry cake with a golden crumb, no icing and no nuts, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dry-cake-banana-cake.webp",
+      "posterSource": "/assets/renders/dry-cake-banana-cake.jpg",
+      "imageSource": "/assets/renders/dry-cake-banana-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    },
+    {
+      "id": "dry-cake-date-cake",
+      "category": "dry-cakes",
+      "name": "Date cake",
+      "sourceSerial": "5",
+      "variants": [
+        {
+          "label": "",
+          "amount": 300
+        }
+      ],
+      "image": "/assets/optimized/menu/dry-cake-date-cake.webp",
+      "model": "/models/dry-cake-date-cake.glb",
+      "imageStatus": "Procedural 3D render — representative; AI menu photography pending; owner approval required",
+      "modelStatus": "Procedural 3D representative model — owner approval required",
+      "sourceFile": "Screenshot_2026-12-18-15-22-20-009_com.whatsapp.jpg",
+      "visual": {
+        "shape": "dry-cake",
+        "baseColor": "#6b4530",
+        "accentColor": "#3b2724",
+        "topping": "date pieces",
+        "prompt": "A simple round date dry cake with a dark moist-looking crumb and visible date pieces, no icing, clean warm-white background",
+        "reference": "menu name and category only"
+      },
+      "poster": "/assets/optimized/posters/dry-cake-date-cake.webp",
+      "posterSource": "/assets/renders/dry-cake-date-cake.jpg",
+      "imageSource": "/assets/renders/dry-cake-date-cake.jpg",
+      "visualReview": "Procedural GLB rendered in Chromium; AI photography pending"
+    }
+  ]
+}

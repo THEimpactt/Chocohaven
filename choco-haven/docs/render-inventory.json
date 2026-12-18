@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "cake-chocolate-heaven",
+    "size": [
+      2.45,
+      1.0679,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.534,
+      0.0
+    ],
+    "meshes": 34
+  },
+  {
+    "id": "cake-dry-fruit-cake",
+    "size": [
+      2.45,
+      1.1444,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5722,
+      0.0
+    ],
+    "meshes": 42
+  },
+  {
+    "id": "cake-chocolate-mousse-cake",
+    "size": [
+      2.45,
+      1.1033,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5517,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-coffee-cake",
+    "size": [
+      2.45,
+      1.0679,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.534,
+      0.0
+    ],
+    "meshes": 12
+  },
+  {
+    "id": "cake-oreo-cake",
+    "size": [
+      2.45,
+      1.2171,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6086,
+      0.0
+    ],
+    "meshes": 37
+  },
+  {
+    "id": "cake-red-velvet-cake",
+    "size": [
+      2.45,
+      1.1133,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5566,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-dairy-milk-cake",
+    "size": [
+      2.45,
+      1.208,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.604,
+      0.0
+    ],
+    "meshes": 11
+  },
+  {
+    "id": "cake-double-fudge-cake",
+    "size": [
+      2.45,
+      1.3245,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6622,
+      0.0
+    ],
+    "meshes": 9
+  },
+  {
+    "id": "cake-kitkat-cake",
+    "size": [
+      2.45,
+      1.315,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6575,
+      0.0
+    ],
+    "meshes": 19
+  },
+  {
+    "id": "cake-lotus-cake",
+    "size": [
+      2.45,
+      1.1591,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5795,
+      0.0
+    ],
+    "meshes": 90
+  },
+  {
+    "id": "cake-malteser-cake",
+    "size": [
+      2.45,
+      1.2276,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6138,
+      0.0
+    ],
+    "meshes": 11
+  },
+  {
+    "id": "cake-toffee-cake",
+    "size": [
+      2.45,
+      1.4059,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.703,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-bounty-cake",
+    "size": [
+      2.45,
+      1.2093,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6046,
+      0.0
+    ],
+    "meshes": 45
+  },
+  {
+    "id": "cake-nutella-cake",
+    "size": [
+      2.45,
+      1.1569,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5785,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-salted-caramel",
+    "size": [
+      2.45,
+      1.1154,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5577,
+      0.0
+    ],
+    "meshes": 15
+  },
+  {
+    "id": "cake-three-milk-cake",
+    "size": [
+      2.45,
+      1.4059,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.703,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-lotus-three-milk-cake",
+    "size": [
+      2.45,
+      1.1154,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5577,
+      0.0
+    ],
+    "meshes": 15
+  },
+  {
+    "id": "cake-dream-cake",
+    "size": [
+      2.45,
+      1.4059,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.703,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cake-ferrero-classic",
+    "size": [
+      2.45,
+      1.2276,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6138,
+      0.0
+    ],
+    "meshes": 11
+  },
+  {
+    "id": "cake-kunafa-cake",
+    "size": [
+      2.45,
+      1.1433,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5716,
+      0.0
+    ],
+    "meshes": 26
+  },
+  {
+    "id": "cake-pistachio-three-milk-cake",
+    "size": [
+      2.45,
+      1.1446,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5723,
+      0.0
+    ],
+    "meshes": 42
+  },
+  {
+    "id": "cake-raffaello-cake",
+    "size": [
+      2.45,
+      1.4059,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.703,
+      0.0
+    ],
+    "meshes": 30
+  },
+  {
+    "id": "cake-creamy-marble-cake",
+    "size": [
+      2.45,
+      1.1391,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5696,
+      0.0
+    ],
+    "meshes": 18
+  },
+  {
+    "id": "cake-golden-honey-cake",
+    "size": [
+      2.45,
+      1.1146,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5573,
+      0.0
+    ],
+    "meshes": 15
+  },
+  {
+    "id": "cake-ferrero-rocher-cake",
+    "size": [
+      2.45,
+      1.2276,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6138,
+      0.0
+    ],
+    "meshes": 11
+  },
+  {
+    "id": "cupcake-ferrero-rocher",
+    "size": [
+      2.45,
+      2.3214,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1607,
+      0.0
+    ],
+    "meshes": 7
+  },
+  {
+    "id": "cupcake-nutella",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cupcake-red-velvet",
+    "size": [
+      1.9066,
+      2.45,
+      1.9066
+    ],
+    "center": [
+      0.0,
+      1.225,
+      0.0
+    ],
+    "meshes": 25
+  },
+  {
+    "id": "cupcake-caramel",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cupcake-lotus-biscoff",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 19
+  },
+  {
+    "id": "cupcake-oreo-cookie",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 19
+  },
+  {
+    "id": "cupcake-cadbury",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cupcake-lite-coffee",
+    "size": [
+      2.45,
+      2.2063,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1031,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "sundae-galaxy",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "sundae-nutell",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "sundae-three-milk",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "sundae-lotus-three-milk",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 32
+  },
+  {
+    "id": "sundae-red-velvet",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 20
+  },
+  {
+    "id": "sundae-lotus-biscoff",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 32
+  },
+  {
+    "id": "sundae-salted-caramel",
+    "size": [
+      2.45,
+      2.3035,
+      2.45
+    ],
+    "center": [
+      0.0,
+      1.1518,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "muffin-chocolate-chip",
+    "size": [
+      2.45,
+      1.7498,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.8749,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "muffin-nutella",
+    "size": [
+      2.45,
+      1.8439,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.922,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "muffin-banana",
+    "size": [
+      2.45,
+      1.6844,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.8422,
+      0.0
+    ],
+    "meshes": 4
+  },
+  {
+    "id": "muffin-blueberry",
+    "size": [
+      2.45,
+      1.7667,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.8834,
+      0.0
+    ],
+    "meshes": 16
+  },
+  {
+    "id": "donut-ferrero-rocher",
+    "size": [
+      2.45,
+      0.9072,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4536,
+      0.0
+    ],
+    "meshes": 46
+  },
+  {
+    "id": "donut-lotus",
+    "size": [
+      2.45,
+      0.8656,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4328,
+      0.0
+    ],
+    "meshes": 46
+  },
+  {
+    "id": "donut-oreo",
+    "size": [
+      2.45,
+      1.0123,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5062,
+      0.0
+    ],
+    "meshes": 48
+  },
+  {
+    "id": "donut-plain-chocolate",
+    "size": [
+      2.45,
+      0.8199,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4099,
+      0.0
+    ],
+    "meshes": 24
+  },
+  {
+    "id": "donut-kitkat",
+    "size": [
+      2.45,
+      0.8656,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4328,
+      0.0
+    ],
+    "meshes": 46
+  },
+  {
+    "id": "donut-pista",
+    "size": [
+      2.45,
+      0.8516,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4258,
+      0.0
+    ],
+    "meshes": 46
+  },
+  {
+    "id": "donut-glazed",
+    "size": [
+      2.45,
+      0.8199,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4099,
+      0.0
+    ],
+    "meshes": 24
+  },
+  {
+    "id": "donut-red-velvet",
+    "size": [
+      2.45,
+      0.8199,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4099,
+      0.0
+    ],
+    "meshes": 24
+  },
+  {
+    "id": "dessert-molten-lava-cup",
+    "size": [
+      2.45,
+      0.9936,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4968,
+      0.0
+    ],
+    "meshes": 6
+  },
+  {
+    "id": "dessert-truffle-chocolate-tart",
+    "size": [
+      2.45,
+      0.4983,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2491,
+      0.0
+    ],
+    "meshes": 32
+  },
+  {
+    "id": "dessert-walnut-tart",
+    "size": [
+      2.45,
+      0.5994,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2997,
+      0.0
+    ],
+    "meshes": 44
+  },
+  {
+    "id": "dessert-apple-pie",
+    "size": [
+      2.45,
+      0.555,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2775,
+      0.0
+    ],
+    "meshes": 10
+  },
+  {
+    "id": "dessert-golden-honey-slice",
+    "size": [
+      2.45,
+      0.8912,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4456,
+      0.0
+    ],
+    "meshes": 8
+  },
+  {
+    "id": "dessert-eclair-cream-puff",
+    "size": [
+      2.45,
+      0.8438,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4219,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "dessert-cream-roll",
+    "size": [
+      2.45,
+      0.9678,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4839,
+      0.0
+    ],
+    "meshes": 4
+  },
+  {
+    "id": "dessert-macaroons",
+    "size": [
+      2.45,
+      0.7105,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.3552,
+      0.0
+    ],
+    "meshes": 17
+  },
+  {
+    "id": "cookie-nutella-filled",
+    "size": [
+      2.45,
+      0.5728,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2864,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cookie-lotus-filled",
+    "size": [
+      2.45,
+      0.5748,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2874,
+      0.0
+    ],
+    "meshes": 5
+  },
+  {
+    "id": "cookie-red-velvet",
+    "size": [
+      2.45,
+      0.4302,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2151,
+      0.0
+    ],
+    "meshes": 11
+  },
+  {
+    "id": "cookie-choco-chip",
+    "size": [
+      2.45,
+      0.4668,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2334,
+      0.0
+    ],
+    "meshes": 15
+  },
+  {
+    "id": "cookie-smile-shape-cookie",
+    "size": [
+      2.45,
+      0.4302,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2151,
+      0.0
+    ],
+    "meshes": 6
+  },
+  {
+    "id": "biscuit-mix-1-kg",
+    "size": [
+      2.45,
+      0.5121,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.256,
+      0.0
+    ],
+    "meshes": 25
+  },
+  {
+    "id": "biscuit-sugar-free-oats-rusk-1-kg",
+    "size": [
+      2.45,
+      1.2434,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6217,
+      0.0
+    ],
+    "meshes": 37
+  },
+  {
+    "id": "biscuit-special-biscuit-1-kg",
+    "size": [
+      2.45,
+      0.4414,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.2207,
+      0.0
+    ],
+    "meshes": 27
+  },
+  {
+    "id": "cheesecake-lotus-cheese",
+    "size": [
+      2.45,
+      1.0906,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5453,
+      0.0
+    ],
+    "meshes": 28
+  },
+  {
+    "id": "cheesecake-strawberry-cheese",
+    "size": [
+      2.45,
+      1.2991,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.6496,
+      0.0
+    ],
+    "meshes": 10
+  },
+  {
+    "id": "cheesecake-blueberry-cheese-cake",
+    "size": [
+      2.45,
+      1.1412,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.5706,
+      0.0
+    ],
+    "meshes": 14
+  },
+  {
+    "id": "brownie-cadbury",
+    "size": [
+      2.45,
+      0.8743,
+      2.17
+    ],
+    "center": [
+      0.0,
+      0.4371,
+      0.0
+    ],
+    "meshes": 8
+  },
+  {
+    "id": "brownie-nutella-belgian",
+    "size": [
+      2.45,
+      0.9554,
+      2.17
+    ],
+    "center": [
+      0.0,
+      0.4777,
+      0.0
+    ],
+    "meshes": 4
+  },
+  {
+    "id": "brownie-hershey-s-fudge",
+    "size": [
+      2.45,
+      0.8883,
+      2.17
+    ],
+    "center": [
+      0.0,
+      0.4441,
+      0.0
+    ],
+    "meshes": 6
+  },
+  {
+    "id": "brownie-special-fudge-brownie",
+    "size": [
+      2.45,
+      1.1844,
+      2.2182
+    ],
+    "center": [
+      0.0,
+      0.5922,
+      0.0
+    ],
+    "meshes": 32
+  },
+  {
+    "id": "brownie-special-nutella-brownie",
+    "size": [
+      2.45,
+      1.0884,
+      2.17
+    ],
+    "center": [
+      0.0,
+      0.5442,
+      0.0
+    ],
+    "meshes": 4
+  },
+  {
+    "id": "dry-cake-vanilla",
+    "size": [
+      2.45,
+      0.9241,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4621,
+      0.0
+    ],
+    "meshes": 36
+  },
+  {
+    "id": "dry-cake-chocolate",
+    "size": [
+      2.45,
+      0.9244,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4622,
+      0.0
+    ],
+    "meshes": 36
+  },
+  {
+    "id": "dry-cake-fruit-cake",
+    "size": [
+      2.45,
+      0.9928,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4964,
+      0.0
+    ],
+    "meshes": 52
+  },
+  {
+    "id": "dry-cake-banana-cake",
+    "size": [
+      2.45,
+      0.9245,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4622,
+      0.0
+    ],
+    "meshes": 36
+  },
+  {
+    "id": "dry-cake-date-cake",
+    "size": [
+      2.45,
+      0.9914,
+      2.45
+    ],
+    "center": [
+      0.0,
+      0.4957,
+      0.0
+    ],
+    "meshes": 52
+  }
+]

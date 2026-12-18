@@ -1,0 +1,20 @@
+reference_slug,reference_title,closest_menu_item_id,closest_menu_item_name,match_type,evidence_notes,redesign_action
+red-velvet-cookie,Freshly Baked Red Velvet Cookie,cookie-red-velvet,Red velvet,direct,Post shows two red velvet cookies with white chips; menu lists a red velvet cookie.,Signature tile links to the item and its 3D view
+chocolate-web-cake,A Web of Chocolate Delight,cake-chocolate-heaven,Chocolate Heaven,partial,White cake with chocolate web pattern and shavings; menu has chocolate cakes but the web decoration is not verified for any single item.,Gallery reference only; no item claim made
+chocolate-filled-bliss,Chocolate-Filled Bliss croissant,,(none),none,Chocolate croissant with coffee; no croissant exists on the supplied menu.,Gallery reference only
+donuts-crave,Donuts Crave tray,donut-oreo,Oreo,partial,Tray of six assorted glazed mini donuts; closest single linked item is the Oreo donut.,Signature tile links to Oreo donut as nearest item
+daily-dose-sundae,Your Daily Dose of Sundae,sundae-red-velvet,Red velvet,direct,Layered red velvet sundae cup with strawberries matches the named menu sundae.,Signature tile + gallery link to the item
+red-velvet-cupcake-special,Why Every Bite Feels Special cupcake,cupcake-red-velvet,Red Velvet,direct,Red wrapper cupcake with cream swirl and red crumb matches the menu item and its 3D rebuild.,Gallery reference; pilot 3D model referenced this post
+lotus-heaven,A Slice of Lotus Heaven,cake-lotus-cake,Lotus Cake,direct,Biscoff-style drip cake with slice served; menu Lotus Cake lists caramel drip and biscuit toppings.,Featured signature tile; hero cake and pilot 3D model referenced this post
+glaze-of-donut-heaven,A Little Glaze of Donut Heaven,donut-oreo,Oreo,partial,Four glazed mini donuts on stands (assortment); no single menu item is identified.,Gallery reference only
+pistachio-cake,Pistachio Cake,cake-pistachio-three-milk-cake,Pistachio three milk cake,direct,Pistachio-covered cake on a stand; menu lists a pistachio cake.,Signature tile links to the item and its 3D view
+coffee-and-croissant,Freshly Brewed Coffee & Buttery Croissant,,(none),none,Coffee and croissant moment; no matching menu item (menu has a coffee cake, which this is not).,Gallery reference only
+sweetest-craving-sundaes,Find Your Sweetest Craving sundaes,sundae-lotus-biscoff,Lotus Biscoff,partial,Two sundaes pictured; menu has several sundaes but the exact pairing is not identified.,Reference only (not placed)
+unlimited-happiness-cake,Secret to Unlimited Happiness chocolate cake,cake-chocolate-heaven,Chocolate Heaven,partial,Dark chocolate cake with pistachio crumb border and a slice cut; decoration not verified for a single menu item.,Gallery reference only; no item claim made
+cupcakes-made-to-crave,Cupcakes Made to Crave,cupcake-red-velvet,Red Velvet,partial,Assortment of four cupcakes including red velvet and caramel; linked item is the nearest single match.,Signature tile links to Red Velvet cupcake
+kitkat-cake,KitKat chocolate cake (reel frame),cake-kitkat-cake,Kitkat Cake,direct,Glossy chocolate cake with wafer fingers matches the named menu cake.,Gallery reference only
+problems-and-solutions,Your Problems, Our Solutions,,(none),none,Brand illustration matching bad days to cake/donuts/cookies/cupcakes; not a product photograph.,Gallery reference only
+oreo-drip-cake,Oreo chocolate drip cake (reel frame),cake-oreo-cake,Oreo cake,direct,Chocolate drip cake with cookie pieces matches the named menu cake.,Reference only (not placed)
+lotus-love-slice,Lotus Love in Every Bite slice,cake-lotus-cake,Lotus Cake,direct,Slice of Lotus cake with caramel drip; same product family as lotus-heaven.,Gallery reference only
+molten-chocolate-heaven,Break Into Chocolate Heaven molten cupcake,dessert-molten-lava-cup,Molten Lava Cup,direct,Molten centre flowing from a chocolate cup matches the menu lava cup.,Gallery reference only
+art-of-perfect-baking,Art of Perfect Baking,,(none),none,Golden topped cake on a lace-edged stand presented as a brand statement; no specific menu item identified.,Gallery reference only

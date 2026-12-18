@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.playwright/
+test-results/
+playwright-report/
+.inspection/
+*.log
+.DS_Store
+
+.arena-venv/
